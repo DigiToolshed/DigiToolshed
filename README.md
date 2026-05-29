@@ -42,7 +42,7 @@
 
 - **Portfolio & Hub:** [meganfrench.info](https://meganfrench.info)  
 - **Digital Lab Journal:** [meganfrench.tech](https://meganfrench.tech)  
-- **LinkedIn:** [linkedin.com/in/meganfrench](https://linkedin.com/in/meganfrench)  
+- **LinkedIn:** [linkedin.com/in/meganfrench](https://linkedin.com/in/stem-ing)  
 - **Blog Posts & Writing:** See pinned repos or visit [meganfrench.tech](https://meganfrench.tech)  
 - **Federal Contracting** [lodgingsources.com] (https://lodgingsources.com)
 ---
