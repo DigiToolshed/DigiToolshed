@@ -1,6 +1,6 @@
 #  Hey, I'm Meg  
 
-**DigiToolshed** is where I build tools, resources, and open-source solutions at the intersection of **health science**, **accessible technology**, and **creative problem-solving**.
+This is my **DigiToolshed** is where I build tools, resources, and open-source solutions at the intersection of **health science**, **accessible technology**, and **creative problem-solving**.
 
 ---
 
